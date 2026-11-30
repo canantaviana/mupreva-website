@@ -71,8 +71,8 @@ define(
     [
         //'dev'  => 'https://pre-dedalo.mupreva.org',
         'dev' => 'https://dedalo.map.museum',
-        //'pre'  => 'https://pre-dedalo.mupreva.org',
-        'pre' => 'https://dedalo.map.museum',
+        'pre'  => 'https://pre-dedalo.mupreva.org',
+        //'pre' => 'https://dedalo.map.museum',
         'prod' => 'https://dedalo.map.museum',
     ][$environment]
 );
@@ -107,8 +107,8 @@ define(
     [
         //'dev'  => 'https://pre-dedalo.map.museum/dedalo6-pre/publication/server_api/v1/json/',
         'dev'  => 'https://dedalo.map.museum/dedalo6/publication/server_api/v1/json/',
-        //'pre'  => 'https://pre-dedalo.map.museum/dedalo6-pre/publication/server_api/v1/json/',
-        'pre'  => 'https://dedalo.map.museum/dedalo6/publication/server_api/v1/json/',
+        'pre'  => 'https://pre-dedalo.map.museum/dedalo6-pre/publication/server_api/v1/json/',
+        //'pre'  => 'https://dedalo.map.museum/dedalo6/publication/server_api/v1/json/',
         'prod' => 'https://dedalo.map.museum/dedalo6/publication/server_api/v1/json/',
     ][$environment]
 );
@@ -119,8 +119,8 @@ define(
     [
         //'dev'  => 'https://pre-dedalo.mupreva.org/dedalo6-pre/core/page/',
         'dev'  => 'https://dedalo.map.museum/dedalo6/core/page/',
-        //'pre'  => 'https://pre-dedalo.mupreva.org/dedalo6-pre/core/page/',
-        'pre'  => 'https://dedalo.map.museum/dedalo6/core/page/',
+        'pre'  => 'https://pre-dedalo.mupreva.org/dedalo6-pre/core/page/',
+        //'pre'  => 'https://dedalo.map.museum/dedalo6/core/page/',
         'prod' => 'https://dedalo.map.museum/dedalo6/core/page/',
     ][$environment]
 );
@@ -148,8 +148,8 @@ define(
     [
         //'dev'  => 'dd5YDtaMUdFWYm4wtKVs5BQy0RMbwoYy',
         'dev'  => 'lsi8wM5s$4KueñwkoPwgs',
-        //'pre'  => 'dd5YDtaMUdFWYm4wtKVs5BQy0RMbwoYy',
-        'pre'  => 'lsi8wM5s$4KueñwkoPwgs',
+        'pre'  => 'dd5YDtaMUdFWYm4wtKVs5BQy0RMbwoYy',
+        //'pre'  => 'lsi8wM5s$4KueñwkoPwgs',
         'prod' => 'lsi8wM5s$4KueñwkoPwgs',
     ][$environment]
 );

@@ -13,6 +13,7 @@ test
 .htaccess~
 .htaccess~~
 .htaccess~~~
+.htpasswd
 *.graffle
 *.data
 .smbdelete*
