@@ -69,8 +69,8 @@ define('__WEB_HOME_URL__',    __WEB_ROOT_WEB__);
 define(
     '__WEB_MEDIA_ENGINE_URL__',
     [
-        //'dev'  => 'https://pre-dedalo.mupreva.org',
-        'dev' => 'https://dedalo.map.museum',
+        'dev'  => 'https://pre-dedalo.mupreva.org',
+        //'dev' => 'https://dedalo.map.museum',
         'pre'  => 'https://pre-dedalo.mupreva.org',
         //'pre' => 'https://dedalo.map.museum',
         'prod' => 'https://dedalo.map.museum',
@@ -105,9 +105,9 @@ include(__WEB_TEMPLATE_PATH__ . '/version.inc');
 define(
     'JSON_TRIGGER_URL',
     [
-        //'dev'  => 'https://pre-dedalo.map.museum/dedalo6-pre/publication/server_api/v1/json/',
-        'dev'  => 'https://dedalo.map.museum/dedalo6/publication/server_api/v1/json/',
-        'pre'  => 'https://pre-dedalo.map.museum/dedalo6-pre/publication/server_api/v1/json/',
+        'dev'  => 'https://pre-dedalo.mupreva.org/dedalo6-pre/publication/server_api/v1/json/',
+        //'dev'  => 'https://dedalo.map.museum/dedalo6/publication/server_api/v1/json/',
+        'pre'  => 'https://pre-dedalo.mupreva.org/dedalo6-pre/publication/server_api/v1/json/',
         //'pre'  => 'https://dedalo.map.museum/dedalo6/publication/server_api/v1/json/',
         'prod' => 'https://dedalo.map.museum/dedalo6/publication/server_api/v1/json/',
     ][$environment]
@@ -117,8 +117,8 @@ define(
 define(
     'DEDALO_EDIT_URL',
     [
-        //'dev'  => 'https://pre-dedalo.mupreva.org/dedalo6-pre/core/page/',
-        'dev'  => 'https://dedalo.map.museum/dedalo6/core/page/',
+        'dev'  => 'https://pre-dedalo.mupreva.org/dedalo6-pre/core/page/',
+        //'dev'  => 'https://dedalo.map.museum/dedalo6/core/page/',
         'pre'  => 'https://pre-dedalo.mupreva.org/dedalo6-pre/core/page/',
         //'pre'  => 'https://dedalo.map.museum/dedalo6/core/page/',
         'prod' => 'https://dedalo.map.museum/dedalo6/core/page/',
@@ -146,8 +146,8 @@ include(__WEB_BASE_PATH__ . '/' . WEB_APP_DIR . '/api/class.json_web_data.php');
 define(
     'API_WEB_USER_CODE',
     [
-        //'dev'  => 'dd5YDtaMUdFWYm4wtKVs5BQy0RMbwoYy',
-        'dev'  => 'lsi8wM5s$4KueñwkoPwgs',
+        'dev'  => 'dd5YDtaMUdFWYm4wtKVs5BQy0RMbwoYy',
+        //'dev'  => 'lsi8wM5s$4KueñwkoPwgs',
         'pre'  => 'dd5YDtaMUdFWYm4wtKVs5BQy0RMbwoYy',
         //'pre'  => 'lsi8wM5s$4KueñwkoPwgs',
         'prod' => 'lsi8wM5s$4KueñwkoPwgs',
